@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arun Pandiyan R - Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 16mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      font-size: 9.6pt;
+      line-height: 1.42;
+      background: #ffffff;
+      max-width: 210mm;
+      margin: 0 auto;
+      padding: 14mm 16mm;
+    }
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+      .page-break {
+        page-break-before: always;
+      }
+    }
+    h1 {
+      font-size: 21pt;
+      font-weight: 700;
+      color: #111827;
+      letter-spacing: -0.2px;
+      margin-bottom: 2px;
+    }
+    .role {
+      font-size: 11.5pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin-bottom: 4px;
+    }
+    .contact {
+      font-size: 8.8pt;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+    .contact span + span {
+      margin-left: 12px;
+    }
+    .header-divider {
+      border: none;
+      border-top: 2px solid #1e3a8a;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-top: 12px;
+      margin-bottom: 7px;
+    }
+    .summary {
+      font-size: 9.4pt;
+      color: #1f2937;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 24px;
+      font-size: 9.2pt;
+    }
+    .skill-group strong {
+      display: block;
+      color: #111827;
+      font-weight: 700;
+    }
+    .exp-item, .project-item {
+      margin-bottom: 10px;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .company, .project-title {
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: #111827;
+    }
+    .location {
+      font-style: italic;
+      font-size: 9pt;
+      color: #4b5563;
+      margin-bottom: 1px;
+    }
+    .job-title {
+      font-weight: 700;
+      color: #111827;
+      font-size: 9.6pt;
+    }
+    .date {
+      font-weight: 600;
+      font-size: 9.2pt;
+      color: #1f2937;
+      white-space: nowrap;
+    }
+    .tech-stack {
+      font-style: italic;
+      font-size: 8.9pt;
+      color: #4b5563;
+      margin-bottom: 3px;
+    }
+    ul {
+      padding-left: 16px;
+      margin-top: 2px;
+    }
+    li {
+      margin-bottom: 2.5px;
+    }
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Arun Pandiyan R</h1>
+    <div class="role">Full Stack Developer — Web &amp; Mobile</div>
+    <div class="contact">
+      <span>Madurai, Tamil Nadu, India</span>
+      <span>+91 9361353481</span>
+      <span>arunpandiyanr37@gmail.com</span>
+      <span>github.com/arun-pandiyan07</span>
+    </div>
+    <hr class="header-divider" />
+  </header>
+
+  <section>
+    <div class="section-title">Professional Summary</div>
+    <p class="summary">
+      Full Stack Developer with <strong>3+ years of experience</strong> building responsive, high-performance <strong>web and mobile applications</strong> across the <strong>React, React Native, TypeScript</strong>, and <strong>Node.js stack</strong>. Skilled in component-driven UI engineering, <strong>Redux</strong> state management, and <strong>REST API</strong> development and integration with <strong>Express.js</strong> and <strong>MongoDB</strong>, alongside native <strong>Android</strong> development. Experienced in delivering <strong>geospatial, waste-management, education</strong>, and <strong>e-commerce</strong> products, with a strong focus on performance optimization, structured debugging, and end-to-end release support.
+    </p>
+  </section>
+
+  <section>
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <strong>Languages</strong>
+        JavaScript &bull; TypeScript
+      </div>
+      <div class="skill-group">
+        <strong>Frontend</strong>
+        React &bull; HTML5 &bull; CSS3 &bull; Bootstrap &bull; Tailwind CSS &bull; React Router &bull; Redux &bull; Zustand &bull; TanStack Query &bull; Vite &bull; i18n &bull; Responsive UI
+      </div>
+      <div class="skill-group">
+        <strong>Backend</strong>
+        Node.js &bull; Express.js &bull; NestJS &bull; Drizzle ORM &bull; Zod &bull; REST APIs &bull; Authentication &bull; JWT &bull; RBAC &bull; API Design
+      </div>
+      <div class="skill-group">
+        <strong>Database</strong>
+        MongoDB &bull; PostgreSQL
+      </div>
+      <div class="skill-group">
+        <strong>Mobile</strong>
+        React Native &bull; Expo &bull; Android Development &bull; Android Studio
+      </div>
+      <div class="skill-group">
+        <strong>API Integration</strong>
+        Axios &bull; Postman &bull; Real-Time Data Handling &bull; Payment Gateway Integration (Razorpay)
+      </div>
+      <div class="skill-group">
+        <strong>Tools</strong>
+        Git &bull; GitHub &bull; Docker &bull; Postman &bull; VS Code &bull; Android Studio
+      </div>
+      <div class="skill-group">
+        <strong>Package Managers</strong>
+        pnpm &bull; npm
+      </div>
+      <div class="skill-group">
+        <strong>Testing &amp; Debugging</strong>
+        Vitest &bull; Playwright &bull; Logs &amp; API Analysis &bull; Performance Profiling &bull; Root-Cause Analysis
+      </div>
+      <div class="skill-group">
+        <strong>Practices</strong>
+        Modular Monolith &bull; Monorepo &bull; Component-Based Architecture &bull; SDLC &bull; Code Reviews &bull; Refactoring
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Professional Experience</div>
+
+    <div class="exp-item">
+      <div class="company">Skandavel WebTech Pvt Ltd</div>
+      <div class="location">Madurai, Tamil Nadu, India</div>
+      <div class="item-header">
+        <div class="job-title">Software Developer – Web &amp; Mobile Applications</div>
+        <div class="date">May 2024 – Present</div>
+      </div>
+      <ul>
+        <li>Built and maintained responsive <strong>React.js</strong> and <strong>React Native</strong> applications in <strong>TypeScript</strong> with <strong>Redux</strong> state management across <strong>four product domains</strong> — geospatial, waste management, education, and e-commerce — for multiple client projects.</li>
+        <li>Integrated <strong>REST APIs</strong> and <strong>real-time data streams</strong> into the UI layer, managing data flow and application state between front-end applications and backend services.</li>
+        <li>Optimized rendering performance through <strong>component optimization</strong>, efficient state handling, and refactoring, keeping interfaces responsive under continuous data updates.</li>
+        <li>Partnered with <strong>UI/UX designers</strong>, backend developers, and stakeholders to clarify requirements and translate them into well-scoped implementation tasks.</li>
+        <li>Debugged production and development issues by analysing logs, API responses, and application state, identifying <strong>root causes</strong> and delivering timely fixes.</li>
+        <li>Supported releases <strong>end to end</strong>, from development through deployment, and resolved post-release issues in collaboration with cross-functional teams.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="company">Abserve Tech</div>
+      <div class="location">Madurai, Tamil Nadu, India</div>
+      <div class="item-header">
+        <div class="job-title">Android Developer</div>
+        <div class="date">Mar 2023 – Aug 2023</div>
+      </div>
+      <ul>
+        <li>Developed performant <strong>Android applications</strong> with responsive, user-friendly interfaces, owning features through the full development lifecycle.</li>
+        <li>Integrated <strong>APIs</strong> and managed data flow between mobile applications and backend services.</li>
+        <li>Implemented secure <strong>payment gateway integration</strong> for in-app transactions.</li>
+        <li>Contributed across development, testing, debugging, <strong>performance optimization</strong>, and deployment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="page-break"></div>
+
+  <section>
+    <div class="section-title">Key Projects</div>
+
+    <div class="project-item">
+      <div class="project-title">Velaan Herd — Farm &amp; Livestock Management Platform</div>
+      <div class="tech-stack">React.js &bull; React Native &bull; TypeScript &bull; NestJS &bull; PostgreSQL &bull; Drizzle ORM &bull; Zustand &bull; TanStack Query</div>
+      <ul>
+        <li>Built cross-platform <strong>web and mobile</strong> applications in a <strong>pnpm modular-monolith monorepo</strong> backed by a <strong>NestJS</strong> and <strong>PostgreSQL / Drizzle ORM</strong> API.</li>
+        <li>Implemented <strong>multi-tenant farm &amp; organisation management</strong>, <strong>role-based access control (RBAC)</strong>, and shared <strong>Zod validation</strong> &amp; typed API client packages across web and mobile.</li>
+        <li>Developed core livestock and farm-operations modules including <strong>Animal Master (with QR tracking)</strong>, milk production, breeding, health/vet, tasks, alerts, inventory, and finance.</li>
+        <li>Integrated <strong>Razorpay</strong> payment workflows, <strong>multi-language i18n</strong> support, and automated <strong>PDF/report rendering</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="project-title">Skandav Connect — Modular Monolith Full-Stack Platform</div>
+      <div class="tech-stack">React.js &bull; React Native &bull; TypeScript &bull; NestJS &bull; PostgreSQL &bull; Drizzle ORM &bull; Zod &bull; Tailwind CSS</div>
+      <ul>
+        <li>Architected a <strong>pnpm monorepo</strong> spanning <strong>NestJS</strong> backend, <strong>React (Vite)</strong> web app, and <strong>React Native</strong> mobile app with shared <strong>Zod validation</strong>, <strong>typed API client</strong>, and <strong>DTO</strong> packages.</li>
+        <li>Enforced strict <strong>modular-monolith boundaries</strong> (<code>AuthGuard &rarr; Controller &rarr; Service &rarr; Repository &rarr; PostgreSQL</code>), <code>httpOnly</code> cookie authentication, and typed error handling.</li>
+        <li>Set up automated quality and testing pipelines including <strong>Vitest</strong> unit/DB tests, <strong>Playwright</strong> E2E &amp; accessibility checks, <strong>i18n</strong> sync, and <strong>Docker</strong> deployment configs.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="project-title">Geospatial Gas Network Platform — Real-Time Monitoring</div>
+      <div class="tech-stack">React Native &bull; React.js &bull; TypeScript &bull; Redux &bull; REST APIs</div>
+      <ul>
+        <li>Built map-based <strong>monitoring and management interfaces</strong> for gas network infrastructure, giving users live visibility into network data and locations.</li>
+        <li>Implemented <strong>real-time data monitoring</strong> and <strong>location tracking</strong>, handling continuous live updates from backend services.</li>
+        <li>Optimized rendering and data handling to keep the application <strong>responsive under continuous data updates</strong>.</li>
+        <li>Structured Redux state management and typed TypeScript components for a maintainable, reusable UI.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="project-title">Waste Classification — Soil Testing &amp; Land Clearance App</div>
+      <div class="tech-stack">React Native &bull; TypeScript &bull; Redux &bull; REST APIs</div>
+      <ul>
+        <li>Developed end-to-end workflows for <strong>sample tracking, image uploads</strong>, and <strong>real-time status updates</strong> for soil testing and land clearance.</li>
+        <li>Improved reliability and performance through <strong>optimized state management</strong> and efficient API handling.</li>
+        <li>Integrated REST APIs to keep sample records and statuses in sync between the app and backend services.</li>
+      </ul>
+    </div>
+
+    <div class="project-item">
+      <div class="project-title">Velaan Bay — Online Marketplace for Farmers</div>
+      <div class="tech-stack">React.js &bull; REST APIs &bull; Payment Integration</div>
+      <ul>
+        <li>Integrated <strong>product management, order tracking</strong>, and <strong>payment workflows</strong> into an online marketplace for farmers.</li>
+        <li>Reduced <strong>load times</strong> through optimized rendering and API handling.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Education</div>
+    <div class="edu-row">
+      <div class="job-title">B.Tech, Information Technology</div>
+      <div class="date">2019 – 2023</div>
+    </div>
+    <div>Sethu Institute of Technology (CGPA: 8.3)</div>
+  </section>
+
+  <section>
+    <div class="section-title">Certifications</div>
+    <div class="job-title">Full Stack Development — Edureka (2023)</div>
+    <p>Hands-on with HTML, CSS, JavaScript, React, Node.js, Express.js, and MongoDB; built RESTful API projects with authentication and performance optimization.</p>
+  </section>
+</body>
+</html>
